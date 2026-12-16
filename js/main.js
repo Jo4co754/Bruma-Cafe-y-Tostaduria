@@ -96,9 +96,9 @@
       const minute = parseInt(getPart('minute'), 10);
       const currentMinutes = hour * 60 + minute;
 
-      // Martes a viernes: 8:00 (480) a 19:30 (1170)
-      // Sábado y domingo: 9:00 (540) a 20:00 (1200)
-      // Lunes: cerrado por tueste
+      // Tuesday to Friday: 8:00 (480) to 19:30 (1170)
+      // Saturday and Sunday: 9:00 (540) to 20:00 (1200)
+      // Monday: closed for roasting
       let isOpen = false;
       let label = '';
 
